@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hard Hat Construction | Quality Building Services</title>
+    <style>
+        /* CSS Styling */
+        body { font-family: 'Arial', sans-serif; margin: 0; line-height: 1.6; color: #333; }
+        header { background: #222; color: #fff; padding: 1rem 0; position: fixed; width: 100%; top: 0; z-index: 1000; }
+        nav { display: flex; justify-content: space-around; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: #f39c12; }
+        
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1541888946425-d81bb19480c5?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover; background-position: center; height: 80vh; 
+            display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center;
+        }
+
+        .btn { background: #f39c12; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; }
+        
+        section { padding: 4rem 2rem; max-width: 1100px; margin: auto; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .card { border: 1px solid #ddd; padding: 20px; border-radius: 8px; text-align: center; }
+        .card i { font-size: 2rem; color: #f39c12; }
+
+        footer { background: #222; color: white; text-align: center; padding: 2rem; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">HARD HAT CONSTRUCTION</div>
+            <a href="#contact" class="btn">Get a Quote</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Building Your Dreams From The Ground Up</h1>
+        <p>Reliable. Professional. Licensed & Insured.</p>
+        <a href="#services" class="btn">Our Services</a>
+    </div>
+
+    <section id="services">
+        <h2 style="text-align:center">What We Do</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Residential</h3>
+                <p>Custom homes and extensions built to your exact specifications.</p>
+            </div>
+            <div class="card">
+                <h3>Renovations</h3>
+                <p>Kitchens, bathrooms, and full home remodeling services.</p>
+            </div>
+            <div class="card">
+                <h3>Commercial</h3>
+                <p>Office build-outs and commercial maintenance work.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" style="background: #f4f4f4;">
+        <h2 style="text-align:center">Contact Us</h2>
+        <div style="max-width: 600px; margin: auto; text-align: center;">
+            <p>Ready to start your project? Give us a call or email us today.</p>
+            <p><strong>Phone:</strong> (555) 123-4567</p>
+            <p><strong>Email:</strong> info@hardhatconstruction.com</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Hard Hat Construction Co. | All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
